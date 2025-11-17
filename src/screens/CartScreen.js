@@ -16,8 +16,8 @@ import {
 import { useDispatch, useSelector } from 'react-redux';
 import {
   selectCartItems,
-  selectCartTotal,
-  selectCartItemsCount,
+  selectCartTotalAmount,
+  selectCartTotalQuantity,
   clearCart,
 } from '../store/cartSlice';
 import CartItem from '../components/CartItem';
@@ -25,8 +25,8 @@ const CartScreen = () => {
   const dispatch = useDispatch();
   // Select cart data from Redux store
   const cartItems = useSelector(selectCartItems);
-  const cartTotal = useSelector(selectCartTotal);
-  const cartItemsCount = useSelector(selectCartItemsCount);
+  const cartTotal = useSelector(selectCartTotalAmount);
+  const cartItemsCount = useSelector(selectCartTotalQuantity);
   // Handle clear cart
   const handleClearCart = () => {
     Alert.alert(

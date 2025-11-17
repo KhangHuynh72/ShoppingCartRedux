@@ -89,7 +89,7 @@ const ProductListScreen = ({ navigation }) => {
         <Text style={styles.headerTitle}>Products</Text>
         <TouchableOpacity style={styles.cartButton} onPress={navigateToCart}>
           <Text style={styles.cartButtonText}>
-            ! Cart {cartQuantity > 0 && `(${cartQuantity})`}
+            Cart {cartQuantity > 0 && `(${cartQuantity})`}
           </Text>
         </TouchableOpacity>
       </View>
